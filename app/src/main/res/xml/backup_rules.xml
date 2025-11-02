@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- 
+        Configurações de backup para o aplicativo.
+        Como usamos arquivos de texto locais, incluímos os arquivos de dados no backup.
+    -->
+    <include domain="file" path="equipes.txt"/>
+    <include domain="file" path="partidas.txt"/>
+    <include domain="file" path="sets.txt"/>
+</full-backup-content>

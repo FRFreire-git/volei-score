@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <item
+        android:id="@+id/nav_equipes"
+        android:icon="@drawable/ic_groups"
+        android:title="@string/nav_equipes" />
+    
+    <item
+        android:id="@+id/nav_partida"
+        android:icon="@drawable/ic_volei"
+        android:title="@string/nav_partida" />
+    
+    <item
+        android:id="@+id/nav_historico"
+        android:icon="@drawable/ic_history"
+        android:title="@string/nav_historico" />
+        
+</menu>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Permite backup dos arquivos de dados na nuvem -->
+        <include domain="file" path="equipes.txt"/>
+        <include domain="file" path="partidas.txt"/>
+        <include domain="file" path="sets.txt"/>
+    </cloud-backup>
+    
+    <device-transfer>
+        <!-- Permite transferir dados entre dispositivos -->
+        <include domain="file" path="equipes.txt"/>
+        <include domain="file" path="partidas.txt"/>
+        <include domain="file" path="sets.txt"/>
+    </device-transfer>
+</data-extraction-rules>

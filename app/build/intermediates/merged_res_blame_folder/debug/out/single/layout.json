@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.example.voleiscore.app-mergeDebugResources-48:/layout/fragment_lista_partidas.xml",
+        "source": "com.example.voleiscore.app-main-51:/layout/fragment_lista_partidas.xml"
+    },
+    {
+        "merged": "com.example.voleiscore.app-mergeDebugResources-48:/layout/fragment_add_edit_equipe.xml",
+        "source": "com.example.voleiscore.app-main-51:/layout/fragment_add_edit_equipe.xml"
+    },
+    {
+        "merged": "com.example.voleiscore.app-mergeDebugResources-48:/layout/fragment_partida.xml",
+        "source": "com.example.voleiscore.app-main-51:/layout/fragment_partida.xml"
+    },
+    {
+        "merged": "com.example.voleiscore.app-mergeDebugResources-48:/layout/activity_main.xml",
+        "source": "com.example.voleiscore.app-main-51:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.voleiscore.app-mergeDebugResources-48:/layout/item_partida_historico.xml",
+        "source": "com.example.voleiscore.app-main-51:/layout/item_partida_historico.xml"
+    },
+    {
+        "merged": "com.example.voleiscore.app-mergeDebugResources-48:/layout/item_equipe.xml",
+        "source": "com.example.voleiscore.app-main-51:/layout/item_equipe.xml"
+    },
+    {
+        "merged": "com.example.voleiscore.app-mergeDebugResources-48:/layout/item_jogador.xml",
+        "source": "com.example.voleiscore.app-main-51:/layout/item_jogador.xml"
+    },
+    {
+        "merged": "com.example.voleiscore.app-mergeDebugResources-48:/layout/fragment_historico.xml",
+        "source": "com.example.voleiscore.app-main-51:/layout/fragment_historico.xml"
+    },
+    {
+        "merged": "com.example.voleiscore.app-mergeDebugResources-48:/layout/fragment_lista_equipes.xml",
+        "source": "com.example.voleiscore.app-main-51:/layout/fragment_lista_equipes.xml"
+    },
+    {
+        "merged": "com.example.voleiscore.app-mergeDebugResources-48:/layout/fragment_selecionar_equipes.xml",
+        "source": "com.example.voleiscore.app-main-51:/layout/fragment_selecionar_equipes.xml"
+    }
+]

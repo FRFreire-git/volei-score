@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="equipes_exemplo">
+        <item>Seleção Brasileira</item>
+        <item>Minas Tênis Clube</item>
+        <item>Sada Cruzeiro</item>
+        <item>Funvic Taubaté</item>
+        <item>EMS Taubaté Funvic</item>
+        <item>Vôlei Renata</item>
+    </string-array>
+</resources>

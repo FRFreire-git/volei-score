@@ -1,0 +1,91 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Vôlei Score</string>
+    
+    <!-- Navigation -->
+    <string name="nav_equipes">Equipes</string>
+    <string name="nav_partida">Partida</string>
+    <string name="nav_historico">Histórico</string>
+    
+    <!-- Equipes -->
+    <string name="titulo_equipes">Equipes</string>
+    <string name="adicionar_equipe">Adicionar Equipe</string>
+    <string name="nome_equipe">Nome da Equipe</string>
+    <string name="jogadores_equipe">Jogadores (opcional)</string>
+    <string name="salvar_equipe">Salvar</string>
+    <string name="editar_equipe">Editar Equipe</string>
+    <string name="excluir_equipe">Excluir</string>
+    <string name="confirmar_exclusao">Confirmar Exclusão</string>
+    <string name="mensagem_exclusao_equipe">Tem certeza que deseja excluir esta equipe?</string>
+    <string name="sim">Sim</string>
+    <string name="nao">Não</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="buscar_equipes">Buscar equipes...</string>
+    <string name="nenhuma_equipe_encontrada">Nenhuma equipe encontrada</string>
+    
+    <!-- Partida -->
+    <string name="titulo_partida">Partida</string>
+    <string name="iniciar_partida">Iniciar Nova Partida</string>
+    <string name="selecionar_equipe_a">Selecionar Equipe A</string>
+    <string name="selecionar_equipe_b">Selecionar Equipe B</string>
+    <string name="vs">VS</string>
+    <string name="set">Set</string>
+    <string name="sets_vencidos">Sets Vencidos</string>
+    <string name="pontuacao_atual">Pontuação Atual</string>
+    <string name="adicionar_ponto">+1</string>
+    <string name="remover_ponto">-1</string>
+    <string name="set_finalizado">Set Finalizado!</string>
+    <string name="partida_finalizada">Partida Finalizada!</string>
+    <string name="vencedor">Vencedor: %s</string>
+    <string name="nova_partida">Nova Partida</string>
+    <string name="continuar_partida">Continuar Partida</string>
+    
+    <!-- Histórico -->
+    <string name="titulo_historico">Histórico</string>
+    <string name="partidas_finalizadas">Partidas Finalizadas</string>
+    <string name="partidas_em_andamento">Partidas em Andamento</string>
+    <string name="ver_detalhes">Ver Detalhes</string>
+    <string name="excluir_partida">Excluir Partida</string>
+    <string name="mensagem_exclusao_partida">Tem certeza que deseja excluir esta partida? Todos os sets serão removidos.</string>
+    <string name="data_partida">Data: %s</string>
+    <string name="resultado_partida" formatted="false">%s %d x %d %s</string>
+    <string name="nenhuma_partida_encontrada">Nenhuma partida encontrada</string>
+    <string name="estatisticas_equipe">Estatísticas</string>
+    <string name="vitorias">Vitórias: %d</string>
+    <string name="derrotas">Derrotas: %d</string>
+    <string name="sets_vencidos_stats">Sets Vencidos: %d</string>
+    <string name="sets_perdidos">Sets Perdidos: %d</string>
+    
+    <!-- Validações e Mensagens -->
+    <string name="erro_nome_vazio">Nome da equipe não pode estar vazio</string>
+    <string name="erro_equipe_existente">Já existe uma equipe com este nome</string>
+    <string name="erro_mesma_equipe">Não é possível criar uma partida com a mesma equipe</string>
+    <string name="erro_equipes_nao_encontradas">Uma ou ambas as equipes não foram encontradas</string>
+    <string name="sucesso_equipe_salva">Equipe salva com sucesso</string>
+    <string name="sucesso_equipe_atualizada">Equipe atualizada com sucesso</string>
+    <string name="sucesso_equipe_removida">Equipe removida com sucesso</string>
+    <string name="sucesso_partida_iniciada">Partida iniciada!</string>
+    <string name="erro_carregar_dados">Erro ao carregar dados</string>
+    <string name="erro_salvar_dados">Erro ao salvar dados</string>
+    
+    <!-- Geral -->
+    <string name="carregando">Carregando...</string>
+    <string name="ok">OK</string>
+    <string name="voltar">Voltar</string>
+    <string name="menu">Menu</string>
+    <string name="splash_subtitle">Gerenciador de Placares</string>
+    
+    <!-- Splash Screen -->
+    <string name="bem_vindo">Bem-vindo ao</string>
+    
+    <!-- Formulários -->
+    <string name="campo_obrigatorio">Campo obrigatório</string>
+    <string name="adicionar_jogador">Adicionar Jogador</string>
+    <string name="nome_jogador">Nome do Jogador</string>
+    <string name="remover_jogador">Remover</string>
+    
+    <!-- Menu -->
+    <string name="configuracoes">Configurações</string>
+    <string name="sobre">Sobre</string>
+    <string name="sair">Sair</string>
+</resources>

@@ -1,0 +1,367 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:2:1-28:12
+INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:2:1-28:12
+INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:2:1-28:12
+INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:2:1-28:12
+MERGED from [androidx.databinding:viewbinding:8.2.0] /Users/freire/.gradle/caches/transforms-3/5a5f75be68b87c53213fb29250e32091/transformed/viewbinding-8.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.7.5] /Users/freire/.gradle/caches/transforms-3/b5cb04520027f52f9c4b571b4cd719c4/transformed/navigation-common-2.7.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/4a9aa14f33d8929ab0167a6ca2cbe72c/transformed/navigation-common-ktx-2.7.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] /Users/freire/.gradle/caches/transforms-3/0395c6749598c0baccb42b1c3f639fdc/transformed/navigation-runtime-2.7.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/d49cf1fe41a72e184a43d5b2e8bd6d2f/transformed/navigation-runtime-ktx-2.7.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-fragment:2.7.5] /Users/freire/.gradle/caches/transforms-3/6c40a9c44b2a95d21aa6178d3cc13fd0/transformed/navigation-fragment-2.7.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/acbdff4b35422bfda25d24f9553a1cae/transformed/navigation-fragment-ktx-2.7.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/048ef443e0afaabcadc0312cad04b0cb/transformed/navigation-ui-ktx-2.7.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui:2.7.5] /Users/freire/.gradle/caches/transforms-3/d082a6a56b05595a912005e951e4a6cb/transformed/navigation-ui-2.7.5/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.10.0] /Users/freire/.gradle/caches/transforms-3/42d59293abbd4d57c2f84939592b2a0d/transformed/material-1.10.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/freire/.gradle/caches/transforms-3/953d9f16f91d0918e4b7b0cad2fdefe9/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/freire/.gradle/caches/transforms-3/90cbbfcf6ddf1a9155ed572f58281a8a/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/freire/.gradle/caches/transforms-3/958dba8872cca7499fde2a4e48981a2b/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/freire/.gradle/caches/transforms-3/fb1611642cea64802c09d6e94565d49f/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/freire/.gradle/caches/transforms-3/9c2d2dba8ef0b2784b575b2e25fba819/transformed/fragment-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/freire/.gradle/caches/transforms-3/2b73cff669f65fad6fad3169ae3f667d/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/freire/.gradle/caches/transforms-3/21073ef8a7b541af96b56304832bf18c/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/freire/.gradle/caches/transforms-3/0eeabb0c0d3238773aec012f9b197999/transformed/activity-ktx-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/freire/.gradle/caches/transforms-3/aa7ab37a20fb84d5100c7f681ec2b69a/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/freire/.gradle/caches/transforms-3/0b3e4594fe729bc60daf7b4ba13d8c86/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/freire/.gradle/caches/transforms-3/a2e70c8bc6e925c6863e8b51742d47a7/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/freire/.gradle/caches/transforms-3/55716960dd2a181585d2bba1983db298/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/freire/.gradle/caches/transforms-3/f179fc481e9b54f1c43e34146393a3df/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/freire/.gradle/caches/transforms-3/6752c7d2245d9f747177d33401bdf781/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/freire/.gradle/caches/transforms-3/32b4281e0af2d7d279d475a58cc32fb7/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/freire/.gradle/caches/transforms-3/8d703110907f357fc459bf2a7cb7d196/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/freire/.gradle/caches/transforms-3/c58d26f5f721d9afc41c12efad4ec952/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/freire/.gradle/caches/transforms-3/df20ec55599979b39a41458bf55c71d2/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/freire/.gradle/caches/transforms-3/1d4c8788c6fa8aa0298a6082fe20ca0e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/freire/.gradle/caches/transforms-3/f498ec2abe531fae4bb0ba0cd94a81f7/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.4.1] /Users/freire/.gradle/caches/transforms-3/7095dcf361ea7b61b018fafcfac22187/transformed/transition-1.4.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.0.0] /Users/freire/.gradle/caches/transforms-3/607388dcf9df1e3289b3ca60664c7b45/transformed/window-1.0.0/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/freire/.gradle/caches/transforms-3/6e873c708838459700fc1459b15fdb3b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/freire/.gradle/caches/transforms-3/705726cd54877aeb21494329d5846f45/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/7b7ddc26beab0ece2287a622b7628963/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/freire/.gradle/caches/transforms-3/d5aa870f0ebedd173c54bb31819e12a0/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/freire/.gradle/caches/transforms-3/8cca63fab81c2f73e216481bffa55d56/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/e9adc2dd5cf76f456a86609e4430b07b/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/freire/.gradle/caches/transforms-3/fccdbbe7909639f703476e84d2dea8ee/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/freire/.gradle/caches/transforms-3/57ac6b8448e1c1be92eaab1cc8bc8d75/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/freire/.gradle/caches/transforms-3/509c0d6b2cdab9858ffc9f6678fe2d5a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/31d53bea79bd8b9e9a6bc8cd32c7eeee/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/653e1000f60a5188a8f7259458dfcdb2/transformed/lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/freire/.gradle/caches/transforms-3/13ce49b8cf1c98d69c0d0925a7e42590/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/freire/.gradle/caches/transforms-3/aeae48b22da7adb9e3dc93687c895848/transformed/core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/freire/.gradle/caches/transforms-3/0d5691870638588d73976704f8e404b5/transformed/core-splashscreen-1.0.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/freire/.gradle/caches/transforms-3/3ac7277f68ce73a3cd7dcc21c1cf4add/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/freire/.gradle/caches/transforms-3/1383c6f73f39ad68482ed9109e3cabb3/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/freire/.gradle/caches/transforms-3/5ca216334d6049eee10d928bbf605526/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/freire/.gradle/caches/transforms-3/faf86c2eead9fba51e41a6ac5d4dc988/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/freire/.gradle/caches/transforms-3/5fc3030baffe6c9ea0583be98c778d97/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/freire/.gradle/caches/transforms-3/1b6d957f9dff701649a5355a8172f32b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/freire/.gradle/caches/transforms-3/312c784a0f5725d52de3436131f2d2d8/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/freire/.gradle/caches/transforms-3/42d3fc2dae143f1b605386e5c0aa443a/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/freire/.gradle/caches/transforms-3/dd62525127d6cbdd009df142dc4f8e61/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/freire/.gradle/caches/transforms-3/9a7a1138bf91b0f7f2451f098fed80fa/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/freire/.gradle/caches/transforms-3/55ba8d80c04837bee81ed6280affbfd9/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:5:5-26:19
+INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:5:5-26:19
+MERGED from [com.google.android.material:material:1.10.0] /Users/freire/.gradle/caches/transforms-3/42d59293abbd4d57c2f84939592b2a0d/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.10.0] /Users/freire/.gradle/caches/transforms-3/42d59293abbd4d57c2f84939592b2a0d/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/freire/.gradle/caches/transforms-3/953d9f16f91d0918e4b7b0cad2fdefe9/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/freire/.gradle/caches/transforms-3/953d9f16f91d0918e4b7b0cad2fdefe9/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.0.0] /Users/freire/.gradle/caches/transforms-3/607388dcf9df1e3289b3ca60664c7b45/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] /Users/freire/.gradle/caches/transforms-3/607388dcf9df1e3289b3ca60664c7b45/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/freire/.gradle/caches/transforms-3/8cca63fab81c2f73e216481bffa55d56/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/freire/.gradle/caches/transforms-3/8cca63fab81c2f73e216481bffa55d56/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/freire/.gradle/caches/transforms-3/faf86c2eead9fba51e41a6ac5d4dc988/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/freire/.gradle/caches/transforms-3/faf86c2eead9fba51e41a6ac5d4dc988/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/freire/.gradle/caches/transforms-3/1b6d957f9dff701649a5355a8172f32b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/freire/.gradle/caches/transforms-3/1b6d957f9dff701649a5355a8172f32b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:12:9-35
+	android:label
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:10:9-41
+	android:fullBackupContent
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:8:9-54
+	android:roundIcon
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:11:9-54
+	tools:targetApi
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:14:9-29
+	android:icon
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:9:9-43
+	android:allowBackup
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:13:9-48
+	android:dataExtractionRules
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:7:9-65
+activity#com.example.voleiscore.MainActivity
+ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:16:9-24:20
+	android:exported
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:18:13-36
+	android:theme
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:19:13-59
+	android:name
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:17:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:20:13-23:29
+action#android.intent.action.MAIN
+ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:21:17-69
+	android:name
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:21:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:22:17-77
+	android:name
+		ADDED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml:22:27-74
+uses-sdk
+INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml
+INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.2.0] /Users/freire/.gradle/caches/transforms-3/5a5f75be68b87c53213fb29250e32091/transformed/viewbinding-8.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.2.0] /Users/freire/.gradle/caches/transforms-3/5a5f75be68b87c53213fb29250e32091/transformed/viewbinding-8.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.5] /Users/freire/.gradle/caches/transforms-3/b5cb04520027f52f9c4b571b4cd719c4/transformed/navigation-common-2.7.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.5] /Users/freire/.gradle/caches/transforms-3/b5cb04520027f52f9c4b571b4cd719c4/transformed/navigation-common-2.7.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/4a9aa14f33d8929ab0167a6ca2cbe72c/transformed/navigation-common-ktx-2.7.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/4a9aa14f33d8929ab0167a6ca2cbe72c/transformed/navigation-common-ktx-2.7.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] /Users/freire/.gradle/caches/transforms-3/0395c6749598c0baccb42b1c3f639fdc/transformed/navigation-runtime-2.7.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] /Users/freire/.gradle/caches/transforms-3/0395c6749598c0baccb42b1c3f639fdc/transformed/navigation-runtime-2.7.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/d49cf1fe41a72e184a43d5b2e8bd6d2f/transformed/navigation-runtime-ktx-2.7.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/d49cf1fe41a72e184a43d5b2e8bd6d2f/transformed/navigation-runtime-ktx-2.7.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.5] /Users/freire/.gradle/caches/transforms-3/6c40a9c44b2a95d21aa6178d3cc13fd0/transformed/navigation-fragment-2.7.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.5] /Users/freire/.gradle/caches/transforms-3/6c40a9c44b2a95d21aa6178d3cc13fd0/transformed/navigation-fragment-2.7.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/acbdff4b35422bfda25d24f9553a1cae/transformed/navigation-fragment-ktx-2.7.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/acbdff4b35422bfda25d24f9553a1cae/transformed/navigation-fragment-ktx-2.7.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/048ef443e0afaabcadc0312cad04b0cb/transformed/navigation-ui-ktx-2.7.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.5] /Users/freire/.gradle/caches/transforms-3/048ef443e0afaabcadc0312cad04b0cb/transformed/navigation-ui-ktx-2.7.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.5] /Users/freire/.gradle/caches/transforms-3/d082a6a56b05595a912005e951e4a6cb/transformed/navigation-ui-2.7.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.5] /Users/freire/.gradle/caches/transforms-3/d082a6a56b05595a912005e951e4a6cb/transformed/navigation-ui-2.7.5/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.10.0] /Users/freire/.gradle/caches/transforms-3/42d59293abbd4d57c2f84939592b2a0d/transformed/material-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.10.0] /Users/freire/.gradle/caches/transforms-3/42d59293abbd4d57c2f84939592b2a0d/transformed/material-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/freire/.gradle/caches/transforms-3/953d9f16f91d0918e4b7b0cad2fdefe9/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/freire/.gradle/caches/transforms-3/953d9f16f91d0918e4b7b0cad2fdefe9/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/freire/.gradle/caches/transforms-3/90cbbfcf6ddf1a9155ed572f58281a8a/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/freire/.gradle/caches/transforms-3/90cbbfcf6ddf1a9155ed572f58281a8a/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/freire/.gradle/caches/transforms-3/958dba8872cca7499fde2a4e48981a2b/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/freire/.gradle/caches/transforms-3/958dba8872cca7499fde2a4e48981a2b/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/freire/.gradle/caches/transforms-3/fb1611642cea64802c09d6e94565d49f/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/freire/.gradle/caches/transforms-3/fb1611642cea64802c09d6e94565d49f/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/freire/.gradle/caches/transforms-3/9c2d2dba8ef0b2784b575b2e25fba819/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/freire/.gradle/caches/transforms-3/9c2d2dba8ef0b2784b575b2e25fba819/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/freire/.gradle/caches/transforms-3/2b73cff669f65fad6fad3169ae3f667d/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/freire/.gradle/caches/transforms-3/2b73cff669f65fad6fad3169ae3f667d/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/freire/.gradle/caches/transforms-3/21073ef8a7b541af96b56304832bf18c/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/freire/.gradle/caches/transforms-3/21073ef8a7b541af96b56304832bf18c/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/freire/.gradle/caches/transforms-3/0eeabb0c0d3238773aec012f9b197999/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/freire/.gradle/caches/transforms-3/0eeabb0c0d3238773aec012f9b197999/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/freire/.gradle/caches/transforms-3/aa7ab37a20fb84d5100c7f681ec2b69a/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/freire/.gradle/caches/transforms-3/aa7ab37a20fb84d5100c7f681ec2b69a/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/freire/.gradle/caches/transforms-3/0b3e4594fe729bc60daf7b4ba13d8c86/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/freire/.gradle/caches/transforms-3/0b3e4594fe729bc60daf7b4ba13d8c86/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/freire/.gradle/caches/transforms-3/a2e70c8bc6e925c6863e8b51742d47a7/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/freire/.gradle/caches/transforms-3/a2e70c8bc6e925c6863e8b51742d47a7/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/freire/.gradle/caches/transforms-3/55716960dd2a181585d2bba1983db298/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/freire/.gradle/caches/transforms-3/55716960dd2a181585d2bba1983db298/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/freire/.gradle/caches/transforms-3/f179fc481e9b54f1c43e34146393a3df/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/freire/.gradle/caches/transforms-3/f179fc481e9b54f1c43e34146393a3df/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/freire/.gradle/caches/transforms-3/6752c7d2245d9f747177d33401bdf781/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/freire/.gradle/caches/transforms-3/6752c7d2245d9f747177d33401bdf781/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/freire/.gradle/caches/transforms-3/32b4281e0af2d7d279d475a58cc32fb7/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/freire/.gradle/caches/transforms-3/32b4281e0af2d7d279d475a58cc32fb7/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/freire/.gradle/caches/transforms-3/8d703110907f357fc459bf2a7cb7d196/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/freire/.gradle/caches/transforms-3/8d703110907f357fc459bf2a7cb7d196/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/freire/.gradle/caches/transforms-3/c58d26f5f721d9afc41c12efad4ec952/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/freire/.gradle/caches/transforms-3/c58d26f5f721d9afc41c12efad4ec952/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/freire/.gradle/caches/transforms-3/df20ec55599979b39a41458bf55c71d2/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/freire/.gradle/caches/transforms-3/df20ec55599979b39a41458bf55c71d2/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/freire/.gradle/caches/transforms-3/1d4c8788c6fa8aa0298a6082fe20ca0e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/freire/.gradle/caches/transforms-3/1d4c8788c6fa8aa0298a6082fe20ca0e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/freire/.gradle/caches/transforms-3/f498ec2abe531fae4bb0ba0cd94a81f7/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/freire/.gradle/caches/transforms-3/f498ec2abe531fae4bb0ba0cd94a81f7/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.4.1] /Users/freire/.gradle/caches/transforms-3/7095dcf361ea7b61b018fafcfac22187/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/freire/.gradle/caches/transforms-3/7095dcf361ea7b61b018fafcfac22187/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] /Users/freire/.gradle/caches/transforms-3/607388dcf9df1e3289b3ca60664c7b45/transformed/window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] /Users/freire/.gradle/caches/transforms-3/607388dcf9df1e3289b3ca60664c7b45/transformed/window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/freire/.gradle/caches/transforms-3/6e873c708838459700fc1459b15fdb3b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/freire/.gradle/caches/transforms-3/6e873c708838459700fc1459b15fdb3b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/freire/.gradle/caches/transforms-3/705726cd54877aeb21494329d5846f45/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/freire/.gradle/caches/transforms-3/705726cd54877aeb21494329d5846f45/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/7b7ddc26beab0ece2287a622b7628963/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/7b7ddc26beab0ece2287a622b7628963/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/freire/.gradle/caches/transforms-3/d5aa870f0ebedd173c54bb31819e12a0/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/freire/.gradle/caches/transforms-3/d5aa870f0ebedd173c54bb31819e12a0/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/freire/.gradle/caches/transforms-3/8cca63fab81c2f73e216481bffa55d56/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/freire/.gradle/caches/transforms-3/8cca63fab81c2f73e216481bffa55d56/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/e9adc2dd5cf76f456a86609e4430b07b/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/e9adc2dd5cf76f456a86609e4430b07b/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/freire/.gradle/caches/transforms-3/fccdbbe7909639f703476e84d2dea8ee/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/freire/.gradle/caches/transforms-3/fccdbbe7909639f703476e84d2dea8ee/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/freire/.gradle/caches/transforms-3/57ac6b8448e1c1be92eaab1cc8bc8d75/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/freire/.gradle/caches/transforms-3/57ac6b8448e1c1be92eaab1cc8bc8d75/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/freire/.gradle/caches/transforms-3/509c0d6b2cdab9858ffc9f6678fe2d5a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/freire/.gradle/caches/transforms-3/509c0d6b2cdab9858ffc9f6678fe2d5a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/31d53bea79bd8b9e9a6bc8cd32c7eeee/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/31d53bea79bd8b9e9a6bc8cd32c7eeee/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/653e1000f60a5188a8f7259458dfcdb2/transformed/lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/freire/.gradle/caches/transforms-3/653e1000f60a5188a8f7259458dfcdb2/transformed/lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/freire/.gradle/caches/transforms-3/13ce49b8cf1c98d69c0d0925a7e42590/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/freire/.gradle/caches/transforms-3/13ce49b8cf1c98d69c0d0925a7e42590/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/freire/.gradle/caches/transforms-3/aeae48b22da7adb9e3dc93687c895848/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/freire/.gradle/caches/transforms-3/aeae48b22da7adb9e3dc93687c895848/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/freire/.gradle/caches/transforms-3/0d5691870638588d73976704f8e404b5/transformed/core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/freire/.gradle/caches/transforms-3/0d5691870638588d73976704f8e404b5/transformed/core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/freire/.gradle/caches/transforms-3/3ac7277f68ce73a3cd7dcc21c1cf4add/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/freire/.gradle/caches/transforms-3/3ac7277f68ce73a3cd7dcc21c1cf4add/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/freire/.gradle/caches/transforms-3/1383c6f73f39ad68482ed9109e3cabb3/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/freire/.gradle/caches/transforms-3/1383c6f73f39ad68482ed9109e3cabb3/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/freire/.gradle/caches/transforms-3/5ca216334d6049eee10d928bbf605526/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/freire/.gradle/caches/transforms-3/5ca216334d6049eee10d928bbf605526/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/freire/.gradle/caches/transforms-3/faf86c2eead9fba51e41a6ac5d4dc988/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/freire/.gradle/caches/transforms-3/faf86c2eead9fba51e41a6ac5d4dc988/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/freire/.gradle/caches/transforms-3/5fc3030baffe6c9ea0583be98c778d97/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/freire/.gradle/caches/transforms-3/5fc3030baffe6c9ea0583be98c778d97/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/freire/.gradle/caches/transforms-3/1b6d957f9dff701649a5355a8172f32b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/freire/.gradle/caches/transforms-3/1b6d957f9dff701649a5355a8172f32b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/freire/.gradle/caches/transforms-3/312c784a0f5725d52de3436131f2d2d8/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/freire/.gradle/caches/transforms-3/312c784a0f5725d52de3436131f2d2d8/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/freire/.gradle/caches/transforms-3/42d3fc2dae143f1b605386e5c0aa443a/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/freire/.gradle/caches/transforms-3/42d3fc2dae143f1b605386e5c0aa443a/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/freire/.gradle/caches/transforms-3/dd62525127d6cbdd009df142dc4f8e61/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/freire/.gradle/caches/transforms-3/dd62525127d6cbdd009df142dc4f8e61/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/freire/.gradle/caches/transforms-3/9a7a1138bf91b0f7f2451f098fed80fa/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/freire/.gradle/caches/transforms-3/9a7a1138bf91b0f7f2451f098fed80fa/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/freire/.gradle/caches/transforms-3/55ba8d80c04837bee81ed6280affbfd9/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/freire/.gradle/caches/transforms-3/55ba8d80c04837bee81ed6280affbfd9/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/freire/Documents/Codes/PlacarApp/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/freire/.gradle/caches/transforms-3/8cca63fab81c2f73e216481bffa55d56/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/freire/.gradle/caches/transforms-3/8cca63fab81c2f73e216481bffa55d56/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/freire/.gradle/caches/transforms-3/1b6d957f9dff701649a5355a8172f32b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/freire/.gradle/caches/transforms-3/1b6d957f9dff701649a5355a8172f32b/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/freire/.gradle/caches/transforms-3/07f422c1ef20066202369fc04865f23c/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] /Users/freire/.gradle/caches/transforms-3/607388dcf9df1e3289b3ca60664c7b45/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/freire/.gradle/caches/transforms-3/607388dcf9df1e3289b3ca60664c7b45/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/freire/.gradle/caches/transforms-3/607388dcf9df1e3289b3ca60664c7b45/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] /Users/freire/.gradle/caches/transforms-3/607388dcf9df1e3289b3ca60664c7b45/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/freire/.gradle/caches/transforms-3/607388dcf9df1e3289b3ca60664c7b45/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/freire/.gradle/caches/transforms-3/607388dcf9df1e3289b3ca60664c7b45/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.example.voleiscore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.voleiscore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/freire/.gradle/caches/transforms-3/48512087240fe8655d9a3aad1ccf41e6/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/freire/.gradle/caches/transforms-3/8cca63fab81c2f73e216481bffa55d56/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/freire/.gradle/caches/transforms-3/8cca63fab81c2f73e216481bffa55d56/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/freire/.gradle/caches/transforms-3/8cca63fab81c2f73e216481bffa55d56/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/freire/.gradle/caches/transforms-3/ef58d5f6dd83e1d7ae001aadf83aece5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_equipes">
+
+    <fragment
+        android:id="@+id/nav_equipes"
+        android:name="com.example.voleiscore.ui.equipe.ListaEquipesFragment"
+        android:label="@string/titulo_equipes"
+        tools:layout="@layout/fragment_lista_equipes">
+        
+        <action
+            android:id="@+id/action_equipes_to_add_edit"
+            app:destination="@id/addEditEquipeFragment" />
+            
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditEquipeFragment"
+        android:name="com.example.voleiscore.ui.equipe.AddEditEquipeFragment"
+        android:label="@string/adicionar_equipe"
+        tools:layout="@layout/fragment_add_edit_equipe">
+        
+        <argument
+            android:name="equipeId"
+            android:defaultValue="-1L"
+            app:argType="long" />
+            
+        <action
+            android:id="@+id/action_add_edit_to_equipes"
+            app:destination="@id/nav_equipes"
+            app:popUpTo="@id/nav_equipes"
+            app:popUpToInclusive="true" />
+            
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_partida"
+        android:name="com.example.voleiscore.ui.partida.PartidaFragment"
+        android:label="@string/titulo_partida"
+        tools:layout="@layout/fragment_partida">
+        
+        <action
+            android:id="@+id/action_partida_to_selecionar_equipes"
+            app:destination="@id/selecionarEquipesFragment" />
+            
+        <argument
+            android:name="partidaId"
+            android:defaultValue="-1L"
+            app:argType="long" />
+            
+    </fragment>
+
+    <fragment
+        android:id="@+id/selecionarEquipesFragment"
+        android:name="com.example.voleiscore.ui.partida.SelecionarEquipesFragment"
+        android:label="@string/iniciar_partida"
+        tools:layout="@layout/fragment_selecionar_equipes">
+        
+        <action
+            android:id="@+id/action_selecionar_to_partida"
+            app:destination="@id/nav_partida"
+            app:popUpTo="@id/nav_partida"
+            app:popUpToInclusive="true" />
+            
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_historico"
+        android:name="com.example.voleiscore.ui.historico.HistoricoFragment"
+        android:label="@string/titulo_historico"
+        tools:layout="@layout/fragment_historico">
+        
+        <action
+            android:id="@+id/action_historico_to_partida"
+            app:destination="@id/nav_partida" />
+            
+    </fragment>
+
+</navigation>

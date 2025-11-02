@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="equipes_exemplo">
+        <item>Seleção Brasileira</item>
+        <item>Minas Tênis Clube</item>
+        <item>Sada Cruzeiro</item>
+        <item>Funvic Taubaté</item>
+        <item>EMS Taubaté Funvic</item>
+        <item>Vôlei Renata</item>
+    </string-array>
+    <color name="background">#FFF5F5F5</color>
+    <color name="black">#FF000000</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="divider">#FFE0E0E0</color>
+    <color name="error">#FFCF6679</color>
+    <color name="on_background">#FF000000</color>
+    <color name="on_error">#FF000000</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_secondary">#FF000000</color>
+    <color name="on_surface">#FF000000</color>
+    <color name="primary">#FF1976D2</color>
+    <color name="primary_dark">#FF0D47A1</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="score_background">#FFF3E5F5</color>
+    <color name="secondary">#FF03DAC6</color>
+    <color name="secondary_dark">#FF00695C</color>
+    <color name="success_green">#FF4CAF50</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="text_secondary">#FF757575</color>
+    <color name="volei_blue">#FF2196F3</color>
+    <color name="volei_orange">#FFFF5722</color>
+    <color name="white">#FFFFFFFF</color>
+    <dimen name="body_text_size">16sp</dimen>
+    <dimen name="button_corner_radius">12dp</dimen>
+    <dimen name="button_margin">8dp</dimen>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="score_button_size">80dp</dimen>
+    <dimen name="score_text_size">48sp</dimen>
+    <dimen name="small_score_button_size">60dp</dimen>
+    <dimen name="small_text_size">14sp</dimen>
+    <dimen name="subtitle_text_size">18sp</dimen>
+    <dimen name="team_name_text_size">20sp</dimen>
+    <dimen name="text_margin">16dp</dimen>
+    <dimen name="title_text_size">24sp</dimen>
+    <string name="adicionar_equipe">Adicionar Equipe</string>
+    <string name="adicionar_jogador">Adicionar Jogador</string>
+    <string name="adicionar_ponto">+1</string>
+    <string name="app_name">Vôlei Score</string>
+    <string name="bem_vindo">Bem-vindo ao</string>
+    <string name="buscar_equipes">Buscar equipes...</string>
+    <string name="campo_obrigatorio">Campo obrigatório</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="carregando">Carregando...</string>
+    <string name="configuracoes">Configurações</string>
+    <string name="confirmar_exclusao">Confirmar Exclusão</string>
+    <string name="continuar_partida">Continuar Partida</string>
+    <string name="data_partida">Data: %s</string>
+    <string name="derrotas">Derrotas: %d</string>
+    <string name="editar_equipe">Editar Equipe</string>
+    <string name="erro_carregar_dados">Erro ao carregar dados</string>
+    <string name="erro_equipe_existente">Já existe uma equipe com este nome</string>
+    <string name="erro_equipes_nao_encontradas">Uma ou ambas as equipes não foram encontradas</string>
+    <string name="erro_mesma_equipe">Não é possível criar uma partida com a mesma equipe</string>
+    <string name="erro_nome_vazio">Nome da equipe não pode estar vazio</string>
+    <string name="erro_salvar_dados">Erro ao salvar dados</string>
+    <string name="estatisticas_equipe">Estatísticas</string>
+    <string name="excluir_equipe">Excluir</string>
+    <string name="excluir_partida">Excluir Partida</string>
+    <string name="iniciar_partida">Iniciar Nova Partida</string>
+    <string name="jogadores_equipe">Jogadores (opcional)</string>
+    <string name="mensagem_exclusao_equipe">Tem certeza que deseja excluir esta equipe?</string>
+    <string name="mensagem_exclusao_partida">Tem certeza que deseja excluir esta partida? Todos os sets serão removidos.</string>
+    <string name="menu">Menu</string>
+    <string name="nao">Não</string>
+    <string name="nav_equipes">Equipes</string>
+    <string name="nav_historico">Histórico</string>
+    <string name="nav_partida">Partida</string>
+    <string name="nenhuma_equipe_encontrada">Nenhuma equipe encontrada</string>
+    <string name="nenhuma_partida_encontrada">Nenhuma partida encontrada</string>
+    <string name="nome_equipe">Nome da Equipe</string>
+    <string name="nome_jogador">Nome do Jogador</string>
+    <string name="nova_partida">Nova Partida</string>
+    <string name="ok">OK</string>
+    <string name="partida_finalizada">Partida Finalizada!</string>
+    <string name="partidas_em_andamento">Partidas em Andamento</string>
+    <string name="partidas_finalizadas">Partidas Finalizadas</string>
+    <string name="pontuacao_atual">Pontuação Atual</string>
+    <string name="remover_jogador">Remover</string>
+    <string name="remover_ponto">-1</string>
+    <string formatted="false" name="resultado_partida">%s %d x %d %s</string>
+    <string name="sair">Sair</string>
+    <string name="salvar_equipe">Salvar</string>
+    <string name="selecionar_equipe_a">Selecionar Equipe A</string>
+    <string name="selecionar_equipe_b">Selecionar Equipe B</string>
+    <string name="set">Set</string>
+    <string name="set_finalizado">Set Finalizado!</string>
+    <string name="sets_perdidos">Sets Perdidos: %d</string>
+    <string name="sets_vencidos">Sets Vencidos</string>
+    <string name="sets_vencidos_stats">Sets Vencidos: %d</string>
+    <string name="sim">Sim</string>
+    <string name="sobre">Sobre</string>
+    <string name="splash_subtitle">Gerenciador de Placares</string>
+    <string name="sucesso_equipe_atualizada">Equipe atualizada com sucesso</string>
+    <string name="sucesso_equipe_removida">Equipe removida com sucesso</string>
+    <string name="sucesso_equipe_salva">Equipe salva com sucesso</string>
+    <string name="sucesso_partida_iniciada">Partida iniciada!</string>
+    <string name="titulo_equipes">Equipes</string>
+    <string name="titulo_historico">Histórico</string>
+    <string name="titulo_partida">Partida</string>
+    <string name="vencedor">Vencedor: %s</string>
+    <string name="ver_detalhes">Ver Detalhes</string>
+    <string name="vitorias">Vitórias: %d</string>
+    <string name="voltar">Voltar</string>
+    <string name="vs">VS</string>
+    <style name="Base.Theme.VoleiScore" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_dark</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_dark</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+    </style>
+    <style name="ScoreButton" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="cornerRadius">40dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_margin">8dp</item>
+    </style>
+    <style name="ScoreButton.Add" parent="ScoreButton">
+        <item name="backgroundTint">@color/success_green</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="ScoreButton.Remove" parent="ScoreButton">
+        <item name="backgroundTint">@color/error</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="ScoreTextLarge">
+        <item name="android:textSize">48sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:gravity">center</item>
+    </style>
+    <style name="TeamNameText">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <style name="Theme.VoleiScore" parent="Base.Theme.VoleiScore"/>
+    <style name="Theme.VoleiScore.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_volei</item>
+        <item name="postSplashScreenTheme">@style/Theme.VoleiScore</item>
+    </style>
+    <style name="VoleiButton" parent="Widget.Material3.Button">
+        <item name="android:layout_margin">8dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="VoleiButton.Primary" parent="VoleiButton">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/on_primary</item>
+    </style>
+    <style name="VoleiButton.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_margin">8dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="strokeColor">@color/primary</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+    <style name="VoleiCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+    </style>
+    <style name="VoleiTextBody" parent="@style/TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+    <style name="VoleiTextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="android:layout_margin">8dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+    <style name="VoleiTextSecondary" parent="@style/TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="VoleiTextSubtitle" parent="@style/TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+    <style name="VoleiTextTitle" parent="@style/TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="VoleiToolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/primary</item>
+        <item name="titleTextColor">@color/on_primary</item>
+        <item name="navigationIconTint">@color/on_primary</item>
+    </style>
+</resources>
